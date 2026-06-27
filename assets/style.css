@@ -12,6 +12,8 @@ a{color:var(--accent);text-decoration:none}
 .hero{padding:64px 0 40px;background:
   radial-gradient(1200px 500px at 50% -200px,rgba(124,92,255,.25),transparent),
   radial-gradient(900px 400px at 80% 0,rgba(91,140,255,.18),transparent)}
+.hero .logo{display:block;width:96px;height:96px;border-radius:20px;margin:0 0 18px;
+  background:#fff;padding:8px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 .kicker{letter-spacing:.18em;font-size:.72rem;color:var(--accent);font-weight:700}
 .hero h1{font-size:clamp(2.6rem,6vw,4.2rem);margin:.2em 0 .1em;letter-spacing:-.02em;
   background:linear-gradient(90deg,#fff,#9bb4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
